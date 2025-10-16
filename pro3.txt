@@ -1,0 +1,2 @@
+2025-10-16 17:06:14,027 ERROR Invalid data types passed to process_data
+2025-10-16 17:09:57,583 ERROR data processed
