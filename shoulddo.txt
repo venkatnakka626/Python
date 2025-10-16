@@ -1,0 +1,2 @@
+2nd largest
+reverse of sentence without using [::-1] and split() and join()

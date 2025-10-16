@@ -1,0 +1,372 @@
+Chatgpt
+🗓️ 5-Day Python + Data + Cloud Crash Plan with Assignments
+Day 1 – Python OOP & Advanced Concepts
+
+Topics:
+
+Classes & Objects
+
+Inheritance, Polymorphism, Encapsulation
+
+Magic methods (__init__, __str__, etc.)
+
+Decorators & Context Managers
+
+Multithreading vs Multiprocessing
+
+Logging & Exception Handling
+
+Assignments / Mini Projects:
+
+Create a Bank Account System:
+
+Classes: Account, SavingsAccount, CurrentAccount
+
+Features: deposit, withdraw, check balance
+
+Use exception handling for invalid operations
+
+Add logging to track transactions
+
+Create a Timer Decorator to measure function execution time.
+
+Implement a multithreaded file downloader (simulate downloading multiple files concurrently).
+
+Day 2 – Data Handling (NumPy & Pandas)
+
+Topics:
+
+NumPy: arrays, slicing, broadcasting, vectorized operations
+
+Pandas: Series, DataFrame, indexing, filtering, groupby, merge, join, concat
+
+Data Cleaning: handle NaN, duplicates, outliers
+
+Reading/writing CSV and JSON files
+
+Assignments / Mini Projects:
+
+Load a CSV file of sales data:
+
+Clean data: handle missing values, remove duplicates
+
+Aggregate: total sales per product, per region
+
+Use NumPy arrays to calculate:
+
+Mean, median, standard deviation of sales
+
+Identify top 3 sales days
+
+Merge two DataFrames (sales + product info) and analyze combined data.
+
+Day 3 – Visualization & Cleaning (Matplotlib & Seaborn)
+
+Topics:
+
+Matplotlib: line, bar, scatter plots
+
+Seaborn: hist, boxplot, heatmap, pairplot
+
+Styling & dashboards
+
+Data Cleaning Case Study (messy dataset)
+
+Assignments / Mini Projects:
+
+Visualize sales data:
+
+Line chart: daily sales
+
+Bar chart: sales per product
+
+Heatmap: sales by region
+
+Load a messy dataset (CSV with missing values & duplicates):
+
+Clean data
+
+Create Seaborn visualizations to identify trends/outliers
+
+Build a mini dashboard (Jupyter Notebook) combining 3–4 plots for analysis.
+
+Day 4 – Cloud & DevOps Automation
+
+Topics:
+
+AWS Boto3: S3 (upload, list, delete files)
+
+AWS EC2: start/stop instances
+
+CloudWatch automation basics
+
+GCP SDK: automate GCS operations, VM instances
+
+CI/CD Scripts with Python (GitHub Actions)
+
+Assignments / Mini Projects:
+
+Python CLI for Cloud Storage:
+
+Upload/download/list files in S3 and GCS buckets
+
+EC2 Instance Manager:
+
+Python script to start, stop, and check status of EC2 instances
+
+CI/CD simulation:
+
+Write a Python script to validate JSON/YAML configs
+
+Use GitHub Actions to run validation on commit
+
+Day 5 – Flask + Djongo + Docker
+
+Topics:
+
+Flask: routes, templates, REST API
+
+MongoDB integration via Djongo ORM
+
+CRUD operations (Create, Read, Update, Delete)
+
+Dockerize Flask App
+
+Local Deployment
+
+Assignments / Mini Projects:
+
+Flask Notes App:
+
+Users can add, view, update, delete notes
+
+Use Djongo for storing notes in MongoDB
+
+Dockerize the app:
+
+Create a Dockerfile
+
+Run container locally
+
+Optional: Extend app with REST API endpoints for notes.
+
+✅ End of 5 Days Outcomes:
+
+Python Advanced Skills: OOP, decorators, multithreading, logging
+
+Data Handling: NumPy, Pandas, data cleaning
+
+Visualization: Matplotlib & Seaborn dashboards
+
+Cloud/DevOps Automation: AWS/GCP scripting, CI/CD basics
+
+Web Development: Flask + Djongo + Docker project
+
+If you want, I can also create a downloadable checklist/table for these 5 days with topics + assignments so you can tick them off as you complete each task.
+
+
+
+
+:gemini
+
+Of course. Here is a comprehensive set of daily assignments designed to test and solidify the concepts you've learned from the video tutorials. Each day's assignment builds in complexity, culminating in a final capstone project.
+
+## 🧑‍💻 Day 1 Assignment: Advanced Python & OOP
+Your goal is to build a command-line "Inventory Management System" for a small store. This will test your understanding of classes, error handling, and advanced Python features.
+
+Part 1: Core OOP Structure
+Create a Product Class:
+
+It should have the following attributes defined in the __init__ method: product_id (string), name (string), price (float), and quantity (integer).
+
+Implement the __str__ magic method to return a user-friendly string representation like: ID: P101, Name: Laptop, Price: ₹85000.00, Quantity: 10.
+
+Implement the __repr__ magic method to return a developer-friendly string like: Product('P101', 'Laptop', 85000.00, 10).
+
+Create an Inventory Class:
+
+The __init__ method should initialize an empty dictionary called products to store Product objects, with the product_id as the key.
+
+Create methods to add_product(product), update_quantity(product_id, new_quantity), and get_product(product_id).
+
+Part 2: Advanced Concepts
+Exception Handling:
+
+In the Inventory class, modify your methods to handle errors. For example, if you try to get a product that doesn't exist, raise a KeyError with a custom message like "Product not found."
+
+If add_product is called with a product ID that already exists, raise a ValueError saying "Product ID already exists."
+
+Decorators:
+
+Write a decorator called log_activity. When applied to any Inventory method, it should print a log message to the console, like LOG: Calling method 'add_product' with product ID P101.
+
+Context Manager:
+
+Create a context manager using contextlib that can be used to "backup" the inventory to a text file.
+
+When the with block is entered, it should open a file inventory_backup.txt.
+
+When the with block is exited (even if an error occurs), it should write the string representation of every product in the inventory to the file and ensure the file is closed.
+
+## 🧑‍💻 Day 2 Assignment: NumPy & Pandas Data Analysis
+You've been given a messy CSV file containing mock sales data. Your task is to clean it and extract valuable insights. You can download the dataset here:
+
+Download Messy Sales Data CSV
+
+Tasks:
+Load and Inspect:
+
+Load the CSV file into a Pandas DataFrame.
+
+Inspect the first 10 rows using .head().
+
+Use .info() and .isnull().sum() to identify missing values and incorrect data types.
+
+Data Cleaning:
+
+Handle NaN: Find all rows with missing values (NaN) and drop them.
+
+Correct Data Types: The 'Order Date' is an object; convert it to a datetime object. The 'Quantity Ordered' and 'Price Each' columns are objects; convert them to numeric types (integer and float, respectively). You'll encounter some non-numeric text in these columns that you'll need to filter out first.
+
+Create New Columns: Create a 'Month' column by extracting the month from the 'Order Date'. Create a 'Sales' column by multiplying 'Quantity Ordered' by 'Price Each'.
+
+Analysis and Insight:
+
+Best Sales Month: Use groupby() on the 'Month' column to determine which month had the highest total sales.
+
+Top Selling Product: Group by the 'Product' column and sum the 'Quantity Ordered' to find the most frequently sold product.
+
+City with Highest Sales: The 'Purchase Address' column contains the full address. Extract the city from this column and create a new 'City' column. Then, find out which city had the highest total sales.
+
+## 🧑‍💻 Day 3 Assignment: Data Visualization Dashboard
+Using the cleaned DataFrame from Day 2, create a set of visualizations to present your findings. Your goal is to create a 2x2 dashboard using matplotlib.pyplot.subplots().
+
+Dashboard Plots:
+Plot 1 (Top-Left): Monthly Sales Trend
+
+Type: Line Plot (Matplotlib).
+
+Purpose: Show the trend of total sales across the months.
+
+X-axis: Month.
+
+Y-axis: Total Sales.
+
+Title: "Monthly Sales Performance".
+
+Plot 2 (Top-Right): Top 5 Selling Products
+
+Type: Horizontal Bar Chart (Seaborn).
+
+Purpose: Clearly display the 5 products with the highest quantity sold.
+
+X-axis: Quantity Ordered.
+
+Y-axis: Product Name.
+
+Title: "Top 5 Best-Selling Products".
+
+Plot 3 (Bottom-Left): Sales by City
+
+Type: Vertical Bar Chart (Seaborn).
+
+Purpose: Compare the total sales for each city.
+
+X-axis: City.
+
+Y-axis: Total Sales.
+
+Title: "Sales Distribution by City". Rotate the x-axis labels for better readability.
+
+Plot 4 (Bottom-Right): Price vs. Quantity Correlation
+
+Type: Scatter Plot (Matplotlib or Seaborn).
+
+Purpose: Investigate if there's a relationship between the price of a product and how many units are sold.
+
+X-axis: Price Each.
+
+Y-axis: Quantity Ordered.
+
+Title: "Price vs. Quantity Ordered".
+
+Finally, use plt.tight_layout() to make your dashboard look clean and save the final image as sales_dashboard.png.
+
+## 🧑‍💻 Day 4 Assignment: Cloud & CI/CD Automation
+Your task is to automate the process of backing up your data analysis results to the cloud and setting up a basic CI/CD pipeline for validation.
+
+Part 1: AWS Boto3 Script
+Write a Python script using Boto3 that does the following:
+
+Accepts a local file path and an S3 bucket name as command-line arguments (use the argparse library).
+
+Creates a new S3 bucket (make sure the name is unique). Handle the case where the bucket already exists.
+
+Uploads two files to this bucket: the cleaned CSV from Day 2 and the sales_dashboard.png from Day 3.
+
+Prints a success message with the public URLs for the uploaded files.
+
+Part 2: GitHub Actions for CI/CD
+Create a new GitHub repository for your project.
+
+Write a simple Python script named validate_data.py that reads a CSV file and checks if it contains the required columns ('Product', 'Sales', 'City'). If not, it should exit with an error.
+
+In your repository, create a .github/workflows directory.
+
+Inside, create a main.yml file to define a GitHub Actions workflow that:
+
+Triggers on every push to the main branch.
+
+Sets up a Python environment.
+
+Installs the project dependencies (e.g., Pandas).
+
+Runs the validate_data.py script on your cleaned sales data CSV. The workflow should fail if your validation script fails.
+
+## 🚀 Day 5 Capstone: Dockerized Flask To-Do List API
+Your final assignment is to build a full-stack, containerized web application. You will create a simple To-Do List API using Flask and MongoDB and then package it with Docker.
+
+Step 1: Build the Flask REST API
+Create a Flask application with the following REST endpoints to manage to-do items. Each to-do item should have a title (string), description (string), and a done (boolean) status.
+
+POST /todos: Creates a new to-do item.
+
+GET /todos: Returns a list of all to-do items.
+
+GET /todos/<id>: Returns a single to-do item by its ID.
+
+PUT /todos/<id>: Updates a to-do item (e.g., marks it as done).
+
+DELETE /todos/<id>: Deletes a to-do item.
+
+Step 2: Integrate with MongoDB
+Use the PyMongo library to connect your Flask app to a MongoDB database.
+
+Implement the logic for each endpoint to perform the corresponding CRUD (Create, Read, Update, Delete) operation in your MongoDB collection.
+
+Step 3: Dockerize the Entire Application
+Create a Dockerfile for your Flask application:
+
+Start from an official Python image (e.g., python:3.9-slim).
+
+Set a working directory.
+
+Copy your requirements.txt file and install the dependencies.
+
+Copy the rest of your application code.
+
+Define the command to run your Flask application (e.g., CMD ["python", "app.py"]).
+
+Create a docker-compose.yml file:
+
+Define two services: api (for your Flask app) and db (for MongoDB).
+
+Use the official mongo image for the db service.
+
+Configure your api service to build from your Dockerfile.
+
+Map the container port for Flask (e.g., 5000) to a host port.
+
+Use environment variables in docker-compose.yml to pass the MongoDB connection string to your Flask app, ensuring it connects to the db service.
+
+Your final deliverable is a project that can be started with a single command: docker-compose up. You should be able to interact with your API using a tool like Postman or curl.

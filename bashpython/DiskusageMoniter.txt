@@ -1,0 +1,10 @@
+Filesystem      Size  Used Avail Use% Mounted on
+rootfs          443G  266G  178G  60% /
+none            443G  266G  178G  60% /dev
+none            443G  266G  178G  60% /run
+none            443G  266G  178G  60% /run/lock
+none            443G  266G  178G  60% /run/shm
+none            443G  266G  178G  60% /run/user
+tmpfs           443G  266G  178G  60% /sys/fs/cgroup
+C:\             443G  266G  178G  60% /mnt/c
+D:\             489G  138G  351G  29% /mnt/d
